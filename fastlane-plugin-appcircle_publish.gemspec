@@ -8,7 +8,8 @@ Gem::Specification.new do |spec|
   spec.author        = 'appcircleio'
   spec.email         = 'cloud@appcircle.io'
 
-  spec.summary       = 'Upload an application binary to an Appcircle Publish profile and/or trigger its publish flow (app store publishing).'
+  spec.summary       = 'Upload iOS and Android builds from CI/CD and publish to the App Store, TestFlight, Google Play, AppGallery and Intune.'
+  spec.description   = 'Upload iOS and Android builds from your CI/CD pipeline to Appcircle Publish to Stores and publish them to the App Store, TestFlight, Google Play, Huawei AppGallery and Microsoft Intune.'
   spec.homepage      = "https://github.com/appcircleio/fastlane-plugin-appcircle_publish"
   spec.license       = "MIT"
 
